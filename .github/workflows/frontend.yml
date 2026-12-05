@@ -1,6 +1,9 @@
 
 name: Frontend CI
 
+#Git Push and Pull Request Workflow for Frontend
+
+#Git Push
 on:
   push:
     branches:
@@ -16,6 +19,7 @@ on:
       - "frontend/my-app/**"
       - ".github/workflows/frontend-ci.yml"
 
+# Checks for Expo and TypeScript
 jobs:
   frontend-check:
     name: Expo and TypeScript checks
@@ -32,7 +36,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
           cache-dependency-path: frontend/my-app/package-lock.json
 
