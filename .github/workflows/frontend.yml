@@ -4,7 +4,7 @@ name: Frontend CI
 #Git Push and Pull Request Workflow for Frontend
 
 #Git Push
-on:
+'on':
   push:
     branches:
       - main
