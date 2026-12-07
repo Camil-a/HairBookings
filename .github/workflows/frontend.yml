@@ -7,7 +7,6 @@ on:
     paths:
       - "frontend/my-app/**"
       - ".github/workflows/frontend-ci.yml"
-
   pull_request:
     branches:
       - main
